@@ -9,3 +9,5 @@ Two examples of color matching can be found here:
 
 Code that generates these files is here: [GitHub](https://github.com/ObscureWare/Console.Core/blob/master/src/ObscureWare.Console.Tests/ColoringVisualTests.cs)
 
+![Default partial demo](https://github.com/ObscureWare/Console.Core/blob/master/demo/Sample_default_1.png)
+![Seba's partial demo](https://github.com/ObscureWare/Console.Core/blob/master/demo/Sample_seba_1.png)
